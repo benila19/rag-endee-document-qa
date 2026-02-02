@@ -1,0 +1,10 @@
+Python is a high-level, general-purpose programming language known for its clear syntax and readability.
+JavaScript is a lightweight, interpreted programming language used primarily for web development.
+Machine learning is a subset of artificial intelligence that allows systems to learn from data.
+Natural language processing enables computers to understand and generate human language.
+Vector databases store data as high-dimensional vectors and are used in similarity search applications.
+Sentence transformers are neural network models used to generate sentence embeddings for NLP tasks.
+Retrieval Augmented Generation combines retrieval-based and generative AI models to produce accurate answers.
+Deep learning uses neural networks with many layers to learn complex patterns in data.
+Python libraries like NumPy and Pandas are widely used for data manipulation and analysis.
+Cloud computing provides on-demand computing resources and services over the internet.
